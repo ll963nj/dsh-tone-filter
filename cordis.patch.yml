@@ -1,4 +1,4 @@
 - insert:
     - id: tone-filter
-      name: '@local/tone-filter'
+      name: dsh-tone-filter
       config: {}
