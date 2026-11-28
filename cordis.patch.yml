@@ -1,0 +1,4 @@
+- insert:
+    - id: tone-filter
+      name: '@local/tone-filter'
+      config: {}

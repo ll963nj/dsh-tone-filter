@@ -1,0 +1,19 @@
+{
+  "name": "@local/tone-filter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "轻量口吻滤镜：生成前 ≤30 字注入 + 生成后 AI 味废话过滤",
+  "type": "module",
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
