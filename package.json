@@ -1,7 +1,6 @@
 {
-  "name": "@local/tone-filter",
+  "name": "dsh-tone-filter",
   "version": "1.0.0",
-  "private": true,
   "description": "轻量口吻滤镜：生成前 ≤30 字注入 + 生成后 AI 味废话过滤",
   "type": "module",
   "exports": {
